@@ -1,7 +1,7 @@
 ⚡️** About Me **:
 
 - 👋 Hi, I’m Dheeraj Gambhir. I have 20+ years of experience in the IT industry. Currently working as an Associate Director-Quality Engineering at *Tavant*. 
-- 👀 🌱 Here is my blog https://testersdigest.blogspot.com/, where I pen down my thoughts about test automation covering Selenium, Playwright, Appium, Rest Assured, Java, JavaScript, TypeScript, Karate, Maven, TestNG, JUnit, Postman, Newman, Jenkins, Git, Azure DevOps, etc.
+- 👀 🌱 Here are my blog pages: https://testersdigest.blogspot.com/ and https://medium.com/@dheerajgambhir, where I pen down my thoughts about test automation covering Selenium, Playwright, Appium, Rest Assured, Java, JavaScript, TypeScript, Karate, Maven, TestNG, JUnit, Postman, Newman, Jenkins, Git, Azure DevOps, etc.
 - Here is my audio podcast channel on [YouTube](https://www.youtube.com/@softwaretestingjournal).
 
 - 📫 You can find me on [LinkedIn](https://www.linkedin.com/in/dheerajgambhir) or write to me at dheeraj.gambhir@gmail.com
